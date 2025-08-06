@@ -11,6 +11,8 @@ A comprehensive Flask-based backend API for medical diagnosis using Retrieval-Au
 - 🌐 **RESTful API**: Complete Flask API with multiple endpoints
 - 💬 **Chat Interface**: Beautiful web-based chat interface
 - 🔒 **Safety First**: Includes medical disclaimers and safety warnings
+### Results
+<img width="1236" height="914" alt="image" src="https://github.com/user-attachments/assets/ac07cd4f-9466-42f2-8671-0fe27aafbe49" />
 
 ## Architecture
 
